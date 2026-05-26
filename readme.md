@@ -33,7 +33,8 @@ Introduzido no ES8 (ES2017). Permite escrever código assíncrono que se parece 
 ## Comparação de Desempenho e Facilidade de Uso
 
 - **Desempenho:** Em termos de tempo de execução no navegador, a diferença de performance entre `XMLHttpRequest`, `fetch` e `async/await` é praticamente nula (microsegundos). Por baixo dos panos, a engine do JavaScript gerencia as Web APIs de forma semelhante na fila de microtasks.
-- **Facilidade de Uso (Do melhor para o pior):** 1. **Async/Await:** De longe a abordagem mais fácil de escrever, ler e dar manutenção.
+- **Facilidade de Uso (Do melhor para o pior):**   
+  1. **Async/Await:** Abordagem mais fácil de escrever, ler e dar manutenção, porém pode ser complexas com multiplas requisições, pessoalmente para projetos maiores prefiro o fetch.
   2. **Fetch com .then():** Muito prático e direto, ideal para requisições simples.
   3. **Promises (XHR encapsulado):** Trabalhoso para escrever do zero.
   4. **XMLHttpRequest:** Extremamente verboso e obsoleto para novos projetos sem o uso de bibliotecas de abstração.
